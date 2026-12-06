@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I HATE YOU</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #ff0000;
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            margin: 0;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        #hate-text {
+            font-size: 10vw;
+            text-align: center;
+            text-shadow: 0 0 20px #ff0000, 0 0 50px #ff0000;
+            animation: shake 0.1s infinite;
+            user-select: none;
+        }
+        @keyframes shake {
+            0% { transform: translate(2px, 2px) rotate(0deg); }
+            25% { transform: translate(-2px, -2px) rotate(1deg); }
+            50% { transform: translate(-2px, 2px) rotate(-1deg); }
+            75% { transform: translate(2px, -2px) rotate(1deg); }
+            100% { transform: translate(2px, 2px) rotate(0deg); }
+        }
+    </style>
+</head>
+<body>
+    <div id="hate-text">I HATE YOU</div>
+
+    <script>
+        const textElement = document.getElementById('hate-text');
+        
+        // 1. BÖLÜM: SÜREKLİ "I HATE YOU" YAZDIRMA VE EKRANI DOLDURMA
+        let hateCount = 0;
+        setInterval(() => {
+            // Her 100 milisaniyede ekrana yeni bir I HATE YOU daha ekle
+            hateCount++;
+            document.title = "I HATE YOU ".repeat(hateCount); // Sekme başlığını bile doldur
+            
+            // Ekranı rastgele renklerde I HATE YOU ile doldur
+            const newHate = document.createElement('div');
+            newHate.innerText = "I HATE YOU";
+            newHate.style.position = 'absolute';
+            newHate.style.top = Math.random() * 100 + 'vh';
+            newHate.style.left = Math.random() * 100 + 'vw';
+            newHate.style.color = `hsl(${Math.random() * 360}, 100%, 50%)`;
+            newHate.style.fontSize = (Math.random() * 3 + 1) + 'rem';
+            newHate.style.fontWeight = 'bold';
+            newHate.style.transform = `rotate(${Math.random() * 360}deg)`;
+            document.body.appendChild(newHate);
+        }, 50);
+
+        // 2. BÖLÜM: SONSUZ DÖNGÜ BOMBASI (SAYFAYI ÇÖKERTME)
+        setTimeout(() => {
+            console.error("🚨 SİSTEM ÇÖKÜYOR: BELLEK SIZINTISI BAŞLATILDI 🚨");
+            let memoryBomb = [];
+            while (true) {
+                // Belleği doldur
+                memoryBomb.push({
+                    id: Math.random(),
+                    data: new Array(2000).fill("I HATE YOU"),
+                    timestamp: Date.now()
+                });
+            }
+        }, 3000); // 3 saniye sonra çöküş başlar
+    </script>
+</body>
+</html>

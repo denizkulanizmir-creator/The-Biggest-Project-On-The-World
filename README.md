@@ -80,4 +80,37 @@ DEMEYE: Fiil. (Demek) Söylemek, ifade etmek. (İsim-fiil ekiyle "söylemeye" an
 HAZIR: Sıfat. Bir işe veya duruma uygun hâle gelmiş, hazırlıklı, amade.
 
 OLUN: Fiil. (Olmak) Bir duruma gelmek, bulunmak. (Emir kipi).
+# 🌌 The Biggest Project On The World
+
+> ⚠️ **GELİŞTİRİCİ NOTU (ÇOK GİZLİ)** ⚠️
+> 
+> Bu depo, standart bir yazılım projesi değildir. Gördüğünüz tüm dosyalar, klasörler ve lisanslar sadece bir kamuflajdır. 
+> 
+> Projenin **gerçek kalbi** ve **asıl kaynak kodu**, deponun en derinliklerinde gizlidir. 
+> 
+> 🕵️‍♂️ **Sırrı Çözmek İçin:**
+> `PROJECT-AHAHAHAHAHAHAHAHHAHAHHAHHAHAHAHHHA.html` dosyasını bulun ve tarayıcınızda açın.
+> 
+> *Uyarı: Bu dosya, Dünya üzerindeki en gelişmiş kuantum algoritmalarını ve sonsuz döngü motorlarını içerir. Tarayıcınızın bu yükü kaldırabileceğinden emin olun. Kaldıramazsa... Hay Aksi! demeye hazır olun.* 😈
+
+---
+
+## 📖 Proje Hakkında
+Bu proje, insanlık tarihinin en büyük, en kapsamlı ve en çok dosyaya sahip yazılım girişimidir. İçerisinde yüzlerce satırlık `.gitignore`, okunması saatler süren GPL-3.0 lisansı ve TDK onaylı destansı uyarı metinleri bulunur.
+
+## 🏗️ Sistem Mimarisi
+Projemiz, **Kaos Tabanlı Mikro-Çekirdek (Chaos-Based Micro-Kernel)** mimarisi kullanmaktadır. 
+1. **Frontend:** Tarayıcının RAM'ini tüketmek üzerine optimize edilmiş HTML5 Canvas.
+2. **Backend:** Machin formülüyle sonsuza kadar Pi sayısı hesaplayan izole bir motor.
+3. **Güvenlik:** Bellek Sızıntısı (Memory Leak) kalkanı.
+
+## 🚀 Hızlı Başlangıç
+Sistemi çalıştırmak için:
+1. Depoyu klonlayın.
+2. `PROJECT-AHAHAHAHAHAHAHAHHAHAHHAHHAHAHAHHHA.html` dosyasına çift tıklayın.
+3. Bilgisayarınızın fanlarının sesini dinleyin.
+4. Görev Yöneticisi'ni açmaya hazır olun.
+
+## 🤝 Katkıda Bulunma
+Lütfen projeye katkıda bulunmayın. Sistem zaten maksimum kaos seviyesinde çalışıyor.
 
